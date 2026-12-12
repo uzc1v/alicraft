@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  box-sizing: border-box;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #091326;
+  font-family: 'Inter', sans-serif;
+}
+
+.font-arcade {
+  font-family: 'Fredoka', sans-serif;
+}
+
+#game-canvas {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  touch-action: none;
+  cursor: crosshair;
+}
+
+.btn-voxel {
+  transition: transform 0.08s ease, box-shadow 0.08s ease, filter 0.15s ease;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.42), inset 0 2px 0 rgba(255, 255, 255, 0.28);
+}
+
+.btn-voxel:hover:not(:disabled) {
+  filter: brightness(1.07);
+  transform: translateY(-1px);
+}
+
+.btn-voxel:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.42);
+}
+
+.btn-voxel:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+
+.hotbar-active {
+  border-color: #38bdf8 !important;
+  background: rgba(14, 165, 233, 0.25) !important;
+  transform: translateY(-4px);
+  box-shadow: 0 0 16px rgba(56, 189, 248, 0.45);
+}
+
+.inv-slot-selected {
+  border-color: #facc15 !important;
+  background: rgba(250, 204, 21, 0.2) !important;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.5);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 999px;
+}
